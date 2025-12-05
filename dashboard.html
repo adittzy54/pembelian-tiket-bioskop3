@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Tiket Bioskop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="assets/download-removebg-preview.png" alt="Logo UT" class="logo">
+                <h1>Tiket Bioskop</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting"></span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li><a href="stok.html" class="nav-link">Informasi Tiket</a></li>
+                <li><a href="tracking.html" class="nav-link">Transaksi</a></li>
+                <li class="dropdown">
+                    <a href="laporan.html" class="nav-link">Laporan</a>
+                    <div class="dropdown-content">
+                        <a href="#">Monitoring Progress Pembelian Tiket</a>
+                    </div>
+                </li>
+                <li><a href="historitransaksi.html" class="nav-link">Histori Transaksi Pembelian Tiket</a></li>
+            </ul>
+        </nav>
+
+        <main class="dashboard-main">
+            <div class="dashboard-cards">
+                <div class="card">
+                    <h3>Pembelian Tiket</h3>
+                    <p>Kelola dan lihat Pembelian Tiket</p>
+                    <a href="stok.html" class="btn-primary">Lihat</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Transaksi</h3>
+                    <p>Proses Untuk Transaksi</p>
+                    <a href="tracking.html" class="btn-primary">Lacak</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Laporan</h3>
+                    <p>Monitoring progress Pembelian Tiket</p>
+                    <a href="#" class="btn-primary">Lihat</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Histori Transaksi</h3>
+                    <p>Lihat riwayat transaksi pembelian Tiket</p>
+                    <a href="historitransaksi.html" class="btn-primary">Lihat</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
